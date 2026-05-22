@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Palette */
+  --color-brand-primary: #8B1E4F;
+  --color-brand-secondary: #A72C5F;
+  --color-brand-complementary: #C14E72;
+  --color-brand-soft: #E4A5B7;
+  --color-brand-neutral: #F7F7F7;
+
+  /* Status Colors */
+  --color-success: #4CAF50;
+  --color-warning: #FFC107;
+  --color-error: #E53935;
+
+  /* Text Colors */
+  --color-text-main: #3D3D3D;
+  --color-text-muted: #707070;
+}
+
+body {
+  @apply bg-brand-neutral text-text-main font-sans antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-display font-bold;
+}
+
+.markdown-body {
+  @apply prose prose-sm max-w-none text-text-main leading-relaxed;
+}
