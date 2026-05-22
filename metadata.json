@@ -1,0 +1,8 @@
+{
+  "name": "Analytix Pro",
+  "description": "A premium data storytelling and machine learning analytics platform with executive dashboards and AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
